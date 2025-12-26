@@ -1,0 +1,31 @@
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 123, 255, 0.7); /* Azul con transparencia */
+    border-radius: 50%; 
+    width: 40px;
+    height: 40px;
+    background-size: 60% 60%; 
+}
+
+.carousel-item img {
+    max-height: 400px;
+    object-fit: contain;
+    margin: auto;
+}
+/*  Estilo navbar */
+.navbar {
+    background: linear-gradient(90deg, #0077b6, #00b4d8);
+}
+.navbar-brand {
+    font-weight: bold;
+    color: white !important;
+}
+.nav-link {
+    color: white !important;
+}
+        /*  Footer */
+footer {
+    margin-top: 50px;
+    background: #f8f9fa;
+    padding: 15px;
+}
